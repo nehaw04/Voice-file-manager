@@ -1,0 +1,9 @@
+sounddevice>=0.4.6
+vosk>=0.3.54
+pyttsx3>=2.90
+PySimpleGUI>=4.60.4
+rapidfuzz>=2.13.7
+send2trash>=1.8.0
+webrtcvad>=2.0.10
+pydub>=0.25.1
+pytest>=7.0.1

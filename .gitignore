@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+models/
+.voice_file_manager_undo.json
